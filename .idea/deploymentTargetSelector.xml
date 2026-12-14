@@ -4,6 +4,7 @@
     <selectionStates>
       <SelectionState runConfigName="dataManagementSQL">
         <option name="selectionMode" value="DROPDOWN" />
+        <DialogSelection />
       </SelectionState>
       <SelectionState runConfigName="dataManagementFileExternalMemory">
         <option name="selectionMode" value="DROPDOWN" />
@@ -13,9 +14,11 @@
       </SelectionState>
       <SelectionState runConfigName="dataManagementPreferenceFragment">
         <option name="selectionMode" value="DROPDOWN" />
+        <DialogSelection />
       </SelectionState>
       <SelectionState runConfigName="dataManagementSharedPreference">
         <option name="selectionMode" value="DROPDOWN" />
+        <DialogSelection />
       </SelectionState>
     </selectionStates>
   </component>
